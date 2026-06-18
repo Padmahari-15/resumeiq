@@ -1,0 +1,6 @@
+{
+  "name": "ResumeIQ",
+  "description": "AI-Powered ATS Resume Analyzer & Score Checker",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
